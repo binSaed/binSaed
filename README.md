@@ -12,17 +12,23 @@
 
 ## About
 
-Lead Mobile Engineer with **7 years** shipping production mobile products at scale. Deep expertise in performance optimization, offline-first architecture, and modular codebases serving **6M+ users**. achieving **99.9% crash-free rates**, Open-source contributor with **315+ GitHub stars** and packages adopted by **5,000+ developers**.
+Lead Mobile Engineer with **7 years** shipping production mobile products at scale. Deep expertise in performance optimization, offline-first architecture, and modular codebases serving **6M+ users**. Open-source contributor with **315+ GitHub stars** and packages adopted by **5,000+ developers**.
 
 ## Currently
 
 **Lead Mobile Engineer** @ <a href="https://istoria.go.link/aFdr1">iStoria</a> — Riyadh, Saudi Arabia (Hybrid)
 
-Leading a 4-engineer mobile squad. Own architecture decisions, hiring bar, release governance, and delivery timelines across iOS and Android. Reduced release cycle from 4 weeks to 1 week via trunk-based development, feature flags, and automated CI/CD.
+Leading a 4-engineer mobile squad. Own architecture decisions, hiring bar, release governance, and delivery timelines across iOS and Android.
+
+## Building
+
+**[AdTo](https://adto.app)** — deep links and install attribution for mobile apps
+
+Links that open the app when it is installed and the store when it is not, deferred deep links that survive the install, and post-install events. Open-source SDKs for [Flutter](https://pub.dev/packages/flutter_adto) and [React Native / Expo](https://www.npmjs.com/package/react-native-adto) · [Docs](https://docs.adto.app)
 
 ## Impact Highlights
 
-- **5M+ users** served in production Flutter apps
+- **Release cycle cut from 4 weeks to 1** via trunk-based development, feature flags, and automated CI/CD
 - **99.9% crash-free rate** via crash budgets and CI quality gates
 - **Sole engineer for 1.5M users** during a team transition
 
@@ -54,11 +60,11 @@ Leading a 4-engineer mobile squad. Own architecture decisions, hiring bar, relea
 
 ## Tech Stack
 
-**Mobile:** Flutter · Dart · Android · iOS
-**Architecture:** Clean Architecture · MVVM · BLoC · SOLID · Dependency Injection
-**Data:** PowerSync · Drift · GraphQL · REST
-**DevOps & Quality:** GitHub Actions · Codemagic · Firebase · Sentry · Integration Testing
-**Leadership:** Architecture Ownership · RFCs · Release Governance · Code Review · Hiring · Mentoring
+- **Mobile:** Flutter · Dart · Android · iOS
+- **Architecture:** Clean Architecture · MVVM · BLoC · SOLID · Dependency Injection
+- **Data:** PowerSync · Drift · GraphQL · REST
+- **DevOps & Quality:** GitHub Actions · Codemagic · Firebase · Sentry · Integration Testing
+- **Leadership:** Architecture Ownership · RFCs · Release Governance · Code Review · Hiring · Mentoring
 
 ## Writing & Case Studies
 
