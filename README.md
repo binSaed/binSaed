@@ -22,7 +22,7 @@ Leading a 4-engineer mobile squad. Own architecture decisions, hiring bar, relea
 
 ## Building
 
-**[AdTo](https://adto.app)** — deep links and install attribution for mobile apps
+**[AdTo](https://adto.app/?utm_source=github&utm_medium=referral&utm_campaign=binsaed_profile)** — deep links and install attribution for mobile apps
 
 Links that open the app when it is installed and the store when it is not, deferred deep links that survive the install, and post-install events. Open-source SDKs for [Flutter](https://pub.dev/packages/flutter_adto) and [React Native / Expo](https://www.npmjs.com/package/react-native-adto) · [Docs](https://docs.adto.app)
 
