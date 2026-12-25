@@ -16,7 +16,7 @@ Lead Mobile Engineer with **7 years** shipping production mobile products at sca
 
 ## Currently
 
-**Lead Mobile Engineer** @ <a href="https://istoria.go.link/aFdr1">iStoria</a> — Riyadh, Saudi Arabia (Hybrid)
+**Lead Mobile Engineer** @ <a href="https://go.istoria.app/noBHs">iStoria</a> — Riyadh, Saudi Arabia (Hybrid)
 
 Leading a 4-engineer mobile squad. Own architecture decisions, hiring bar, release governance, and delivery timelines across iOS and Android.
 
